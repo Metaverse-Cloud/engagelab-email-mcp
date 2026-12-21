@@ -40,3 +40,5 @@ jobs:
       - name: Publish
         if: ${{ !inputs.dry_run }}
         run: npm publish --access public
+        env:
+          NPM_CONFIG_LOGLEVEL: verbose
