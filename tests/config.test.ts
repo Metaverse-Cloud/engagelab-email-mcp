@@ -6,6 +6,8 @@ import { registeredTools } from '../src/tools.js';
 test('infers base URL from secret key region', () => {
   assert.equal(inferBaseUrlFromSecretKey('sk_sg_abc'), 'https://email.api.engagelab.cc');
   assert.equal(inferBaseUrlFromSecretKey('sk_TR_abc'), 'https://emailapi-tr.engagelab.com');
+  assert.equal(inferBaseUrlFromSecretKey('sk_us_abc'), 'https://emailapi-us.engagelab.com');
+  assert.equal(inferBaseUrlFromSecretKey('sk_de_abc'), 'https://emailapi-de.engagelab.com');
   assert.equal(inferBaseUrlFromSecretKey('sk_eu_abc'), undefined);
   assert.equal(inferBaseUrlFromSecretKey('not-a-key'), undefined);
 });

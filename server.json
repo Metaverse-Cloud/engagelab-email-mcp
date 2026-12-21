@@ -6,18 +6,18 @@
     "url": "https://github.com/Metaverse-Cloud/engagelab-email-mcp",
     "source": "github"
   },
-  "version": "0.1.3",
+  "version": "0.2.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@engagelabemail/mcp",
-      "version": "0.1.3",
+      "version": "0.2.0",
       "transport": {
         "type": "stdio"
       },
       "environmentVariables": [
         {
-          "description": "EngageLab Secret Key starting with sk_. The region prefix (sk_sg_ / sk_tr_) determines the API node.",
+          "description": "EngageLab Secret Key starting with sk_. The region prefix (sk_sg_ / sk_tr_ / sk_us_ / sk_de_) determines the API node.",
           "isRequired": true,
           "format": "string",
           "isSecret": true,
