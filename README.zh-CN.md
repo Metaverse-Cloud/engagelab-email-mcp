@@ -123,14 +123,14 @@ client = MultiServerMCPClient({
 | 环境变量 | 必填 | 说明 |
 |---|---|---|
 | `ENGAGELAB_EMAIL_SECRET_KEY` | 是 | 以 `sk_` 开头的 Secret Key |
-| `ENGAGELAB_EMAIL_BASE_URL` | 否 | 覆盖 API 地址。默认由密钥区域推断：`sg` → 新加坡，`tr` → 土耳其 |
+| `ENGAGELAB_EMAIL_BASE_URL` | 否 | 覆盖 API 地址。默认由密钥区域推断：`sg` → 新加坡，`tr` → 土耳其，`us` → 美国，`de` → 德国 |
 
 限制：每封邮件最多 10 个附件、共 10MB（在工具入参中以 base64 编码）。
 
 ## 故障排查
 
 - **`list_mailboxes` 返回空列表** —— 账号下还没有邮箱。请到 EngageLab 控制台创建（见快速开始第 2 步）。目前 agent 还不能自建邮箱。
-- **401 / `code 100101`** —— Secret Key 错误或已吊销。检查 `ENGAGELAB_EMAIL_SECRET_KEY`，并确认密钥区域前缀（`sk_sg_` / `sk_tr_`）与所用节点一致。
+- **401 / `code 100101`** —— Secret Key 错误或已吊销。检查 `ENGAGELAB_EMAIL_SECRET_KEY`，并确认密钥区域前缀（`sk_sg_` / `sk_tr_` / `sk_us_` / `sk_de_`）与所用节点一致。
 - **无法确定 API 地址** —— 密钥区域前缀无法识别。请显式设置 `ENGAGELAB_EMAIL_BASE_URL`。
 - **回复显示成了新会话** —— 请用 `reply_email`（而非 `send_email`），以保住 In-Reply-To 头和线程关系。
 

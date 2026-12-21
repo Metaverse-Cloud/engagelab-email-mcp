@@ -3,7 +3,7 @@
 > Local stdio MCP server for EngageLab Agent Email: each AI agent gets its own mailbox — send, receive, monitor and reply to email with thread context, through the Model Context Protocol.
 
 Install: `npx -y @engagelabemail/mcp` (npm package `@engagelabemail/mcp`, MIT, Node >= 20)
-Config: `mcpServers` entry with command `npx`, args `["-y", "@engagelabemail/mcp"]`, env `ENGAGELAB_EMAIL_SECRET_KEY=sk_sg_your_key` (region inferred from key prefix `sk_sg_` / `sk_tr_`)
+Config: `mcpServers` entry with command `npx`, args `["-y", "@engagelabemail/mcp"]`, env `ENGAGELAB_EMAIL_SECRET_KEY=sk_sg_your_key` (region inferred from key prefix `sk_sg_` / `sk_tr_` / `sk_us_` / `sk_de_`)
 Works with: Claude Desktop, Claude Code, Cursor, and any MCP-compatible client.
 
 Tools (9):

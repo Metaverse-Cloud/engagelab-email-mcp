@@ -1,6 +1,8 @@
 const SECRET_KEY_BASE_URL_MAP: Record<string, string> = {
   sg: 'https://email.api.engagelab.cc',
   tr: 'https://emailapi-tr.engagelab.com',
+  us: 'https://emailapi-us.engagelab.com',
+  de: 'https://emailapi-de.engagelab.com',
 };
 
 export interface AgentEmailConfig {
